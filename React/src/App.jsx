@@ -3,7 +3,7 @@ import Navbar from './pages/navbar'
 function App() {
   
   return (
-  <Navbar/>
+  <Home/>
   )
   // return (
   // <Home/>

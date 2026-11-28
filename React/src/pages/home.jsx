@@ -1,9 +1,12 @@
 import "./home.css";
+import Navbar from "./navbar";
 import maggie from '../assets/maggie.webp'
 import milk from '../assets/milk.webp'
 import chips from'../assets/chips.jpg'
 function Home() {
   return (
+    <>
+    <Navbar/>
     <div className="home">
       <section className="hero">
         <h1> Welcome to Hostelhub</h1>
@@ -111,6 +114,7 @@ function Home() {
   </div>
 </section>
     </div>
+    </>
   );
 }
 
