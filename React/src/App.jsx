@@ -1,9 +1,13 @@
-import './App.css'
-import Navbar from './pages/navbar.jsx'
+import Home from './pages/home'
+import Navbar from './pages/navbar'
 function App() {
+  
   return (
-    <Navbar/>
+  <Navbar/>
   )
+  // return (
+  // <Home/>
+  // )
 }
 
-export default App
+export default App;
